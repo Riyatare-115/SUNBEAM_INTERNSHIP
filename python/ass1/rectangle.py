@@ -1,0 +1,6 @@
+length=int(input("enter length:"))
+print(f"length={length}")
+breadth=int(input("enter breadth:"))
+print(f"breadth={breadth}")
+print(f"area of rectangle={length * breadth}")
+print(f"perimeter of rectangle={2*(length + breadth)}")
